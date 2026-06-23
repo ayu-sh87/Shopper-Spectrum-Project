@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# Dataset — too large / not needed at runtime (models are pre-built).
+# Download it locally only if you want to retrain.
+data/*.csv
+data/*.xlsx
+
+# Oversized artefact — never commit (exceeds GitHub's 100 MB limit).
+models/similarity.joblib
+
+# NOTE: the small model files (kmeans, scaler, segment_map, recommendations)
+# ARE committed on purpose so the deployed app works without retraining.
+
+# OS / editor
+.DS_Store
+.vscode/
